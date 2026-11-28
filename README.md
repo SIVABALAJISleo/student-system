@@ -113,7 +113,7 @@ Make sure you have installed:
 Open your terminal and execute:
 
 ```bash
-git clone 
+git clone https://github.com/SIVABALAJISleo/student-system
 ```
 
 ### Step 2: Navigate to the Project Directory
